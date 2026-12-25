@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "A voice narration studio for matching the style, pace, pauses, and tone of a reference voice clip.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
